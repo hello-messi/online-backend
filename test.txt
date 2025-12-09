@@ -1,0 +1,43 @@
+1️⃣ Class: User (Parent Class)
+name (private)
+email (private)
+
+Methods:
+setName($name)
+getName()
+setEmail($email)
+getEmail()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2️⃣ Class: Admin (Child Class)
+
+Inherits from User
+
+Extra encapsulated property:
+
+role (private) → default "admin"
+
+Methods:
+
+setRole($role)
+
+getRole()
+
+3️⃣ Create an object of the Admin class
+
+Set name and email using setters
+
+Print name, email, and role
